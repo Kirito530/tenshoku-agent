@@ -1,0 +1,15 @@
+services:
+  frontend:
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: /api
+
+  caddy:
+    image: caddy:2
+    container_name: job_agent_caddy
+    ports:
+      - "8088:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - frontend
+      - backend

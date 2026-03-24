@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.next/
+coverage/
+desktop/src-tauri/target/
+desktop/node_modules/
+credentials/
+*.log
+.DS_Store

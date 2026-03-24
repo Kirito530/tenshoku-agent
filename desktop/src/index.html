@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天職探し支援AIエージェント</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        background: #f7f7f8;
+        color: #111827;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 56px auto;
+        padding: 24px;
+      }
+      .card {
+        background: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+      }
+      h1 {
+        font-size: 24px;
+        margin-top: 0;
+      }
+      p {
+        line-height: 1.7;
+        color: #374151;
+      }
+      .row {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+      button {
+        border: 0;
+        background: #111827;
+        color: white;
+        border-radius: 10px;
+        padding: 12px 16px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .sub {
+        background: #e5e7eb;
+        color: #111827;
+      }
+      .urlbox {
+        margin-top: 16px;
+        padding: 12px;
+        border-radius: 10px;
+        background: #f3f4f6;
+        font-size: 13px;
+        word-break: break-all;
+      }
+      .warn {
+        margin-top: 12px;
+        color: #92400e;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>天職探し支援AIエージェント</h1>
+        <p>
+          このデスクトップアプリは、公開されたAIエージェント本体へ接続して起動します。
+          希望条件・適性・現実性の3軸から、求人を提案します。
+        </p>
+        <div class="urlbox" id="app-url">接続先: 未設定</div>
+        <div class="warn">
+          このアプリは限定公開されたAIエージェントへ接続します。ログイン情報を入力してご利用ください。
+        </div>
+        <div class="row">
+          <button id="open-app">アプリ本体を開く</button>
+          <button id="open-doc" class="sub">案内ページを開く</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
